@@ -633,43 +633,53 @@
         <img id="lightboxImage" src="" alt="Expanded project image">
     </div>
 
-    <!-- IMAGE LIGHTBOX JAVASCRIPT -->
-    <script>
-        const projectImages = document.querySelectorAll('.project-visual img');
-        const imageLightbox = document.getElementById('imageLightbox');
-        const lightboxImage = document.getElementById('lightboxImage');
-        const lightboxClose = document.getElementById('lightboxClose');
+    
+<!-- IMAGE LIGHTBOX JAVASCRIPT -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
 
-        // Open image when clicked
-        projectImages.forEach(image => {
-            image.addEventListener('click', () => {
-                if (!image.complete || image.naturalWidth === 0) return;
+    const lightbox = document.getElementById('imageLightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const closeButton = document.getElementById('lightboxClose');
 
-                imageLightbox.classList.add('active');
-                lightboxImage.src = image.src;
-                lightboxImage.alt = image.alt;
-            });
-        });
+    document.querySelectorAll('.project-visual img').forEach(function (image) {
 
-        // Close using the close button
-        lightboxClose.addEventListener('click', () => {
-            imageLightbox.classList.remove('active');
-        });
+        image.addEventListener('click', function () {
 
-        // Close when clicking outside the image
-        imageLightbox.addEventListener('click', event => {
-            if (event.target === imageLightbox) {
-                imageLightbox.classList.remove('active');
+            if (!image.complete || image.naturalWidth === 0) {
+                return;
             }
+
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+            lightbox.classList.add('active');
+
         });
 
-        // Close using Escape key
-        document.addEventListener('keydown', event => {
-            if (event.key === 'Escape') {
-                imageLightbox.classList.remove('active');
-            }
-        });
-    </script>
+    });
 
+    closeButton.addEventListener('click', function () {
+        lightbox.classList.remove('active');
+        lightboxImage.src = '';
+    });
+
+    lightbox.addEventListener('click', function (event) {
+        if (event.target === lightbox) {
+            lightbox.classList.remove('active');
+            lightboxImage.src = '';
+        }
+    });
+
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+            lightbox.classList.remove('active');
+            lightboxImage.src = '';
+        }
+    });
+
+});
+</script>
+
+    
 </body>
 </html>
