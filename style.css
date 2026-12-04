@@ -1326,3 +1326,178 @@ body {
         padding: 15px;
     }
 }
+
+
+/* ==================================
+   FINAL COMPACT INTERFACE
+================================== */
+
+/* Overall spacing */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 65px;
+}
+
+body {
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+/* Navigation */
+.navbar {
+    padding: 9px 22px;
+    min-height: 60px;
+}
+
+.nav-links {
+    gap: 15px;
+}
+
+.nav-links a {
+    font-size: 11px;
+}
+
+/* Hero section */
+.hero {
+    min-height: 440px;
+    padding: 45px 22px;
+    gap: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 4.5vw, 58px);
+    margin: 8px 0 12px;
+}
+
+.hero-description {
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.image-frame {
+    width: 260px;
+    height: 300px;
+}
+
+/* All sections */
+.section {
+    padding: 45px 22px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: clamp(25px, 3vw, 34px);
+}
+
+/* About and skills */
+.about-grid {
+    gap: 25px;
+}
+
+.about-text p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.skill-group {
+    padding: 16px;
+}
+
+/* Project cards */
+.projects-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.project-card {
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.project-visual {
+    height: 125px;
+}
+
+.project-info {
+    padding: 13px;
+}
+
+.project-info h3 {
+    font-size: 16px;
+    margin: 6px 0;
+}
+
+.project-info > p:not(.project-result) {
+    font-size: 10px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.project-tech {
+    gap: 4px;
+    margin: 8px 0;
+}
+
+.project-tech span {
+    font-size: 9px;
+    padding: 4px 6px;
+}
+
+.project-links {
+    gap: 9px;
+    margin-top: 10px;
+    padding-top: 9px;
+}
+
+.project-links a {
+    font-size: 9px;
+}
+
+/* Research and leadership */
+.research-content {
+    padding: 22px;
+    gap: 25px;
+}
+
+.experience-card {
+    padding: 17px;
+}
+
+/* Contact */
+.contact-section {
+    padding: 50px 22px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+    .section {
+        padding: 38px 18px;
+    }
+
+    .hero {
+        padding: 40px 18px;
+        min-height: auto;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-visual {
+        height: 155px;
+    }
+
+    .project-info {
+        padding: 15px;
+    }
+}
