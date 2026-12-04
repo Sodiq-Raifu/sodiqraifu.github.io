@@ -1236,3 +1236,48 @@ body {
     }
 }
 
+
+
+/* Compact project cards */
+.projects-grid {
+    gap: 16px;
+}
+
+.project-card {
+    border-radius: 12px;
+    max-width: 100%;
+}
+
+.project-image {
+    height: 135px;
+}
+
+.project-info {
+    padding: 14px 16px;
+}
+
+.project-info h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.project-info p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.project-tags {
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.project-tags span {
+    font-size: 11px;
+    padding: 4px 8px;
+}
+
+.project-links {
+    gap: 12px;
+    font-size: 12px;
+}
