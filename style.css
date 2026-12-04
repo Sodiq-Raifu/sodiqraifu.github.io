@@ -1281,3 +1281,57 @@ body {
     gap: 12px;
     font-size: 12px;
 }
+
+
+
+/* COMPACT PROJECT CARDS */
+.project-card {
+    border-radius: 12px;
+    padding: 14px;
+    gap: 10px;
+}
+
+.project-visual {
+    height: 140px;
+    min-height: 140px;
+    border-radius: 9px;
+}
+
+.project-info {
+    padding: 10px 4px 4px;
+}
+
+.project-info h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.project-info p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.project-tags {
+    gap: 6px;
+    margin: 8px 0;
+}
+
+.project-tags span {
+    font-size: 11px;
+    padding: 4px 8px;
+}
+
+.project-links {
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.project-links a {
+    font-size: 12px;
+}
+
+/* TIGHTER PROJECT GRID */
+.projects-grid {
+    gap: 18px;
+}
