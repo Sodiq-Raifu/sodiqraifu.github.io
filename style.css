@@ -1284,26 +1284,27 @@ body {
 
 
 
-/* COMPACT PROJECT CARDS */
-.project-card {
-    border-radius: 12px;
-    padding: 14px;
-    gap: 10px;
+/* Compact project cards */
+.projects-grid {
+    gap: 16px;
 }
 
-.project-visual {
-    height: 140px;
-    min-height: 140px;
-    border-radius: 9px;
+.project-card {
+    border-radius: 12px;
+    max-width: 100%;
+}
+
+.project-image {
+    height: 135px;
 }
 
 .project-info {
-    padding: 10px 4px 4px;
+    padding: 14px 16px;
 }
 
 .project-info h3 {
-    font-size: 18px;
-    margin-bottom: 6px;
+    font-size: 17px;
+    margin-bottom: 7px;
 }
 
 .project-info p {
@@ -1314,7 +1315,7 @@ body {
 
 .project-tags {
     gap: 6px;
-    margin: 8px 0;
+    margin-bottom: 12px;
 }
 
 .project-tags span {
@@ -1324,14 +1325,5 @@ body {
 
 .project-links {
     gap: 12px;
-    margin-top: 10px;
-}
-
-.project-links a {
     font-size: 12px;
-}
-
-/* TIGHTER PROJECT GRID */
-.projects-grid {
-    gap: 18px;
 }
